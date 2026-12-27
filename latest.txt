@@ -1,0 +1,10 @@
+versionCode=128
+versionName=1.2.8
+apk=BeeLauncher-1.2.3-SFFoxgraph-BlueUI.apk
+size=410041937
+sha256=f664886ee8cd2eb113da3b1b558cf0b14b5f851a160c0ae405d231b02343f0b4
+notes=Blue UI + โหมดมืด/สว่าง + รองรับภาษาไทย/อังกฤษ
+notes=โหมดสัตว์เลี้ยง (Pet Mode) + ปุ่มลอย 3 ปุ่ม
+notes=ลดแสงหน้าจออัตโนมัติเมื่อเปิดไฟหน้า
+notes=ตั้งค่าเริ่มต้น CarPlay/Android Auto + ปรับความละเอียด CarPlay (DPI)
+notes=แก้การอ่านค่าเบรกมือตอนดับรถ + แก้แถบล่างและอาการจอดำตอนสตาร์ทรถ
